@@ -1,0 +1,15 @@
+model,recorded_train_accuracy,recorded_test_accuracy
+Logistic Regression,0.776855,0.736902
+Logistic Regression Tuned,0.776367,0.776367
+Decision Tree,1,0.873576
+Decision Tree Tuned,0.969727,0.864465
+Random Forest,1,0.974943
+Random Forest Tuned,1,0.977221
+SVM,1,0.76082
+SVM Tuned,0.782227,0.740319
+Gaussian NB,0.908691,0.859909
+Gaussian NB Tuned,0.908691,0.864465
+KNN,0.791504,0.685649
+KNN Tuned,1,0.735763
+XGBoost,1,0.961276
+XGBoost Tuned,1,0.960137
